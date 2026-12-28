@@ -232,6 +232,7 @@ PRODUCT_PACKAGES += \
     NcmTetheringOverlay \
     SettingsOverlayVEUX \
     SystemUIOverlayVEUX \
+    UpdaterOverlayVEUX \
     WifiOverlayVEUX
 
 PRODUCT_PACKAGES += \
